@@ -1,21 +1,21 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T06:15:06+08:00",
+  "updatedAt": "2026-11-30T06:24:07+08:00",
   "weather": {
     "ok": true,
     "provider": "cyberboss",
-    "description": "晴",
-    "iconKey": "clear",
-    "tempC": -3.35,
-    "feelsLikeC": -5.6,
+    "description": "雾霾",
+    "iconKey": "fog",
+    "tempC": -3.85,
+    "feelsLikeC": -6.2,
     "humidity": 93,
-    "windKph": 1.88,
+    "windKph": 1.81,
     "windDir": "",
     "place": "北京",
-    "observedAt": "2026-11-30T05:49:19+08:00",
-    "fetchedAt": "2026-11-30T06:15:06+08:00",
+    "observedAt": "2026-11-30T06:19:19+08:00",
+    "fetchedAt": "2026-11-30T06:24:07+08:00",
     "error": null,
-    "checkedAt": "2026-11-30T06:15:06+08:00",
-    "lastSuccessAt": "2026-11-30T06:15:06+08:00",
+    "checkedAt": "2026-11-30T06:24:07+08:00",
+    "lastSuccessAt": "2026-11-30T06:24:07+08:00",
     "stale": false
   },
   "sources": {
@@ -25,10 +25,10 @@ window.DASH_DATA = {
       "balance": 2.82,
       "currency": "CNY",
       "detail": "余额 ¥2.82",
-      "fetchedAt": "2026-11-30T06:15:00+08:00",
+      "fetchedAt": "2026-11-30T06:24:00+08:00",
       "error": null,
-      "checkedAt": "2026-11-30T06:15:06+08:00",
-      "lastSuccessAt": "2026-11-30T06:15:06+08:00",
+      "checkedAt": "2026-11-30T06:24:07+08:00",
+      "lastSuccessAt": "2026-11-30T06:24:07+08:00",
       "stale": false
     },
     "claude": {
@@ -40,30 +40,30 @@ window.DASH_DATA = {
           "usedPct": 10,
           "resetAt": "2026-11-30T06:40:00+08:00",
           "stale": false,
-          "checkedAt": "2026-11-30T06:15:06+08:00",
-          "lastSuccessAt": "2026-11-30T06:15:06+08:00"
+          "checkedAt": "2026-11-30T06:24:07+08:00",
+          "lastSuccessAt": "2026-11-30T06:24:07+08:00"
         },
         {
           "name": "7天",
           "usedPct": 34,
           "resetAt": "2026-12-03T20:00:00+08:00",
           "stale": false,
-          "checkedAt": "2026-11-30T06:15:06+08:00",
-          "lastSuccessAt": "2026-11-30T06:15:06+08:00"
+          "checkedAt": "2026-11-30T06:24:07+08:00",
+          "lastSuccessAt": "2026-11-30T06:24:07+08:00"
         },
         {
           "name": "Fable",
           "usedPct": 0,
           "resetAt": "2026-11-19T20:00:00+08:00",
           "stale": true,
-          "checkedAt": "2026-11-30T06:15:06+08:00",
+          "checkedAt": "2026-11-30T06:24:07+08:00",
           "lastSuccessAt": "2026-11-17T16:00:04+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T06:15:00+08:00",
+      "fetchedAt": "2026-11-30T06:24:00+08:00",
       "error": "部分额度窗口沿用上次成功值",
-      "checkedAt": "2026-11-30T06:15:06+08:00",
-      "lastSuccessAt": "2026-11-30T06:15:06+08:00",
+      "checkedAt": "2026-11-30T06:24:07+08:00",
+      "lastSuccessAt": "2026-11-30T06:24:07+08:00",
       "stale": false,
       "partialStale": true
     },
@@ -77,22 +77,22 @@ window.DASH_DATA = {
           "resetAt": null,
           "detailText": "↻ -",
           "stale": false,
-          "checkedAt": "2026-11-30T06:15:06+08:00",
-          "lastSuccessAt": "2026-11-30T06:15:06+08:00"
+          "checkedAt": "2026-11-30T06:24:07+08:00",
+          "lastSuccessAt": "2026-11-30T06:24:07+08:00"
         },
         {
           "name": "周",
-          "usedPct": 40,
+          "usedPct": 41,
           "resetAt": "2026-12-02T15:22:23+08:00",
           "stale": false,
-          "checkedAt": "2026-11-30T06:15:06+08:00",
-          "lastSuccessAt": "2026-11-30T06:15:06+08:00"
+          "checkedAt": "2026-11-30T06:24:07+08:00",
+          "lastSuccessAt": "2026-11-30T06:24:07+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T06:15:00+08:00",
+      "fetchedAt": "2026-11-30T06:24:00+08:00",
       "error": null,
-      "checkedAt": "2026-11-30T06:15:06+08:00",
-      "lastSuccessAt": "2026-11-30T06:15:06+08:00",
+      "checkedAt": "2026-11-30T06:24:07+08:00",
+      "lastSuccessAt": "2026-11-30T06:24:07+08:00",
       "stale": false
     },
     "kimi": {
@@ -104,16 +104,16 @@ window.DASH_DATA = {
           "usedPct": 0,
           "resetAt": "2026-11-30T09:02:02+08:00",
           "stale": false,
-          "checkedAt": "2026-11-30T06:15:06+08:00",
-          "lastSuccessAt": "2026-11-30T06:15:06+08:00"
+          "checkedAt": "2026-11-30T06:24:07+08:00",
+          "lastSuccessAt": "2026-11-30T06:24:07+08:00"
         },
         {
           "name": "周",
           "usedPct": 31,
           "resetAt": "2026-12-04T13:02:02+08:00",
           "stale": false,
-          "checkedAt": "2026-11-30T06:15:06+08:00",
-          "lastSuccessAt": "2026-11-30T06:15:06+08:00"
+          "checkedAt": "2026-11-30T06:24:07+08:00",
+          "lastSuccessAt": "2026-11-30T06:24:07+08:00"
         },
         {
           "name": "月",
@@ -123,15 +123,15 @@ window.DASH_DATA = {
           "stale": true,
           "healthCode": "monthly_login_required",
           "healthMessage": "月额度获取失败，当前为旧值",
-          "checkedAt": "2026-11-30T06:15:06+08:00",
+          "checkedAt": "2026-11-30T06:24:07+08:00",
           "lastSuccessAt": "2026-11-18T08:06:06+08:00",
           "detailText": "⚠ 月额度获取失败，当前为旧值"
         }
       ],
-      "fetchedAt": "2026-11-30T06:15:00+08:00",
+      "fetchedAt": "2026-11-30T06:24:00+08:00",
       "error": "部分额度窗口沿用上次成功值",
-      "checkedAt": "2026-11-30T06:15:06+08:00",
-      "lastSuccessAt": "2026-11-30T06:15:06+08:00",
+      "checkedAt": "2026-11-30T06:24:07+08:00",
+      "lastSuccessAt": "2026-11-30T06:24:07+08:00",
       "stale": false,
       "partialStale": true,
       "quotaWatch": {
@@ -140,7 +140,7 @@ window.DASH_DATA = {
         "target": "月",
         "message": "月额度获取失败，当前为旧值",
         "firstSeenAt": "2026-11-19T08:00:07+08:00",
-        "checkedAt": "2026-11-30T06:15:06+08:00",
+        "checkedAt": "2026-11-30T06:24:07+08:00",
         "weeklyIncreasePct": 0,
         "fiveHourIncreasePct": 0,
         "contradictionChecks": 0,
