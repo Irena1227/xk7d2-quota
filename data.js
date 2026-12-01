@@ -1,21 +1,21 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T07:24:06+08:00",
+  "updatedAt": "2026-12-02T07:36:06+08:00",
   "weather": {
     "ok": true,
     "provider": "cyberboss",
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": -0.75,
-    "feelsLikeC": -3.3,
-    "humidity": 78,
+    "description": "雾霾",
+    "iconKey": "fog",
+    "tempC": 0.95,
+    "feelsLikeC": -1.2,
+    "humidity": 95,
     "windKph": 4.03,
     "windDir": "",
     "place": "北京",
-    "observedAt": "2026-12-02T04:49:47+08:00",
-    "fetchedAt": "2026-12-02T07:24:06+08:00",
+    "observedAt": "2026-12-02T07:34:49+08:00",
+    "fetchedAt": "2026-12-02T07:36:06+08:00",
     "error": null,
-    "checkedAt": "2026-12-02T07:24:06+08:00",
-    "lastSuccessAt": "2026-12-02T07:24:06+08:00",
+    "checkedAt": "2026-12-02T07:36:06+08:00",
+    "lastSuccessAt": "2026-12-02T07:36:06+08:00",
     "stale": false
   },
   "sources": {
@@ -25,10 +25,10 @@ window.DASH_DATA = {
       "balance": 2.8,
       "currency": "CNY",
       "detail": "余额 ¥2.80",
-      "fetchedAt": "2026-12-02T07:24:00+08:00",
+      "fetchedAt": "2026-12-02T07:36:00+08:00",
       "error": null,
-      "checkedAt": "2026-12-02T07:24:06+08:00",
-      "lastSuccessAt": "2026-12-02T07:24:06+08:00",
+      "checkedAt": "2026-12-02T07:36:06+08:00",
+      "lastSuccessAt": "2026-12-02T07:36:06+08:00",
       "stale": false
     },
     "claude": {
@@ -37,33 +37,33 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 7,
+          "usedPct": 16,
           "resetAt": "2026-12-02T09:39:59+08:00",
           "stale": false,
-          "checkedAt": "2026-12-02T07:24:06+08:00",
-          "lastSuccessAt": "2026-12-02T07:24:06+08:00"
+          "checkedAt": "2026-12-02T07:36:06+08:00",
+          "lastSuccessAt": "2026-12-02T07:36:06+08:00"
         },
         {
           "name": "7天",
           "usedPct": 51,
           "resetAt": "2026-12-03T19:59:59+08:00",
           "stale": false,
-          "checkedAt": "2026-12-02T07:24:06+08:00",
-          "lastSuccessAt": "2026-12-02T07:24:06+08:00"
+          "checkedAt": "2026-12-02T07:36:06+08:00",
+          "lastSuccessAt": "2026-12-02T07:36:06+08:00"
         },
         {
           "name": "Fable",
           "usedPct": 0,
           "resetAt": "2026-11-19T20:00:00+08:00",
           "stale": true,
-          "checkedAt": "2026-12-02T07:24:06+08:00",
+          "checkedAt": "2026-12-02T07:36:06+08:00",
           "lastSuccessAt": "2026-11-17T16:00:04+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T07:24:00+08:00",
+      "fetchedAt": "2026-12-02T07:36:00+08:00",
       "error": "部分额度窗口沿用上次成功值",
-      "checkedAt": "2026-12-02T07:24:06+08:00",
-      "lastSuccessAt": "2026-12-02T07:24:06+08:00",
+      "checkedAt": "2026-12-02T07:36:06+08:00",
+      "lastSuccessAt": "2026-12-02T07:36:06+08:00",
       "stale": false,
       "partialStale": true
     },
@@ -77,22 +77,22 @@ window.DASH_DATA = {
           "resetAt": null,
           "detailText": "↻ -",
           "stale": false,
-          "checkedAt": "2026-12-02T07:24:06+08:00",
-          "lastSuccessAt": "2026-12-02T07:24:06+08:00"
+          "checkedAt": "2026-12-02T07:36:06+08:00",
+          "lastSuccessAt": "2026-12-02T07:36:06+08:00"
         },
         {
           "name": "周",
           "usedPct": 54,
           "resetAt": "2026-12-02T15:22:23+08:00",
           "stale": false,
-          "checkedAt": "2026-12-02T07:24:06+08:00",
-          "lastSuccessAt": "2026-12-02T07:24:06+08:00"
+          "checkedAt": "2026-12-02T07:36:06+08:00",
+          "lastSuccessAt": "2026-12-02T07:36:06+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T07:24:00+08:00",
+      "fetchedAt": "2026-12-02T07:36:00+08:00",
       "error": null,
-      "checkedAt": "2026-12-02T07:24:06+08:00",
-      "lastSuccessAt": "2026-12-02T07:24:06+08:00",
+      "checkedAt": "2026-12-02T07:36:06+08:00",
+      "lastSuccessAt": "2026-12-02T07:36:06+08:00",
       "stale": false
     },
     "kimi": {
@@ -104,16 +104,16 @@ window.DASH_DATA = {
           "usedPct": 0,
           "resetAt": "2026-12-02T11:02:02+08:00",
           "stale": false,
-          "checkedAt": "2026-12-02T07:24:06+08:00",
-          "lastSuccessAt": "2026-12-02T07:24:06+08:00"
+          "checkedAt": "2026-12-02T07:36:06+08:00",
+          "lastSuccessAt": "2026-12-02T07:36:06+08:00"
         },
         {
           "name": "周",
           "usedPct": 59,
           "resetAt": "2026-12-04T13:02:02+08:00",
           "stale": false,
-          "checkedAt": "2026-12-02T07:24:06+08:00",
-          "lastSuccessAt": "2026-12-02T07:24:06+08:00"
+          "checkedAt": "2026-12-02T07:36:06+08:00",
+          "lastSuccessAt": "2026-12-02T07:36:06+08:00"
         },
         {
           "name": "月",
@@ -123,15 +123,15 @@ window.DASH_DATA = {
           "stale": true,
           "healthCode": "monthly_login_required",
           "healthMessage": "月额度获取失败，当前为旧值",
-          "checkedAt": "2026-12-02T07:24:06+08:00",
+          "checkedAt": "2026-12-02T07:36:06+08:00",
           "lastSuccessAt": "2026-11-18T08:06:06+08:00",
           "detailText": "⚠ 月额度获取失败，当前为旧值"
         }
       ],
-      "fetchedAt": "2026-12-02T07:24:00+08:00",
+      "fetchedAt": "2026-12-02T07:36:00+08:00",
       "error": "部分额度窗口沿用上次成功值",
-      "checkedAt": "2026-12-02T07:24:06+08:00",
-      "lastSuccessAt": "2026-12-02T07:24:06+08:00",
+      "checkedAt": "2026-12-02T07:36:06+08:00",
+      "lastSuccessAt": "2026-12-02T07:36:06+08:00",
       "stale": false,
       "partialStale": true,
       "quotaWatch": {
@@ -140,7 +140,7 @@ window.DASH_DATA = {
         "target": "月",
         "message": "月额度获取失败，当前为旧值",
         "firstSeenAt": "2026-11-19T08:00:07+08:00",
-        "checkedAt": "2026-12-02T07:24:06+08:00",
+        "checkedAt": "2026-12-02T07:36:06+08:00",
         "weeklyIncreasePct": 0,
         "fiveHourIncreasePct": 0,
         "contradictionChecks": 0,
@@ -155,7 +155,7 @@ window.DASH_DATA = {
     }
   },
   "quote": {
-    "text": "岁寒，然后知松柏之后凋也。",
-    "source": "《论语·子罕》"
+    "text": "我把我整个的灵魂都给你，连同它的怪癖，耍小脾气，忽明忽暗，一千八百种坏毛病。它真讨厌，只有一点好，爱你。",
+    "source": "王小波致李银河的信（《爱你就像爱生命》）"
   }
 };
